@@ -21,10 +21,6 @@ junit.xml plugin for Kiwi TCMS
     :target: https://tcms.kiwitcms.org/plan/7/
     :alt: TP for kiwitcms/junit.xml-plugin (master)
 
-.. image:: https://tidelift.com/badges/package/pypi/kiwitcms-junit.xml-plugin
-    :target: https://tidelift.com/subscription/pkg/pypi-kiwitcms-junit.xml-plugin?utm_source=pypi-kiwitcms-junit.xml-plugin&utm_medium=github&utm_campaign=readme
-    :alt: Tidelift
-
 .. image:: https://opencollective.com/kiwitcms/tiers/sponsor/badge.svg?label=sponsors&color=brightgreen
    :target: https://opencollective.com/kiwitcms#contributors
    :alt: Become a sponsor
